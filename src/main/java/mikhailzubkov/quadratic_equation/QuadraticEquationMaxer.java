@@ -1,4 +1,4 @@
-package mikhailzubkov;
+package mikhailzubkov.quadratic_equation;
 
 import mikhailzubkov.QuadraticEquation;
 import mikhailzubkov.exceptions.NoSolutionException;
