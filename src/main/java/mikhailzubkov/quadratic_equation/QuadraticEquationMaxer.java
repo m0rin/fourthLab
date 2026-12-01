@@ -1,5 +1,8 @@
 package mikhailzubkov;
 
+import mikhailzubkov.QuadraticEquation;
+import mikhailzubkov.exceptions.NoSolutionException;
+
 public class QuadraticEquationMaxer {
     private final QuadraticEquation quadraticEquation;
 
