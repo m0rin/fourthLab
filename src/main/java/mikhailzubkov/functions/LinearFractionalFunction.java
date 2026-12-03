@@ -1,5 +1,6 @@
 package mikhailzubkov.functions;
 
+import mikhailzubkov.exceptions.OutOfDomainException;
 import mikhailzubkov.interfaces.BoundedRealFunction;
 
 public class LinearFractionalFunction implements BoundedRealFunction {
@@ -18,7 +19,7 @@ public class LinearFractionalFunction implements BoundedRealFunction {
         if (lowerBound > upperBound) {
             throw new IllegalArgumentException("lowerBound must be less than upperBound");
         }
-        if (lowerBound < -d / c && -d / c < upperBound) {
+        if (lowerBound <= -d / c && -d / c <= upperBound) {
             throw new IllegalArgumentException("function is not define on this segment");
         }
         this.a = a;
@@ -37,8 +38,8 @@ public class LinearFractionalFunction implements BoundedRealFunction {
         }
         double tempC = denominator.getA();
         double tempD = denominator.getB();
-        if (tempLowerBound < -tempD / tempC && -tempD / tempC < tempUpperBound) {
-            throw new IllegalArgumentException("function is not define on this segment");
+        if (tempLowerBound <= -tempD / tempC && -tempD / tempC <= tempUpperBound) {
+            throw new OutOfDomainException("function is not define on this segment");
         }
         this.a = numerator.getA();
         this.b = numerator.getB();
