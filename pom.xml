@@ -44,5 +44,11 @@
       <artifactId>QuadraticEquation</artifactId>
       <version>1.2-SNAPSHOT</version>
     </dependency>
+
+    <dependency>
+      <groupId>mikhailzubkov</groupId>
+      <artifactId>thirdLab</artifactId>
+      <version>1.2-SNAPSHOT</version>
+    </dependency>
   </dependencies>
 </project>
