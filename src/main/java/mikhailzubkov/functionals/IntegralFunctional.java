@@ -28,8 +28,7 @@ public class IntegralFunctional<T extends BoundedRealFunction>
         }
 
         double result = 0.0;
-        double value = minIntegralLim;
-        double step = 2 * DELTA;
+        double value = minIntegralLim + DELTA / 2;
 
         while (value < maxIntegralLim) {
             result += function.evaluate(value) * step;
