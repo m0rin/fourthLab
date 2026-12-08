@@ -30,9 +30,9 @@ public class IntegralFunctional<T extends BoundedRealFunction>
         double result = 0.0;
         double value = minIntegralLim + DELTA / 2;
 
-        while (value < maxIntegralLim) {
-            result += function.evaluate(value) * step;
-            value += step;
+        for (int i = 0; i < NUMBER_OF_INTERVALS; i++) {
+            result += function.evaluate(value) * DELTA;
+            value += DELTA;
         }
 
         if (lowerIntegrationLimit > upperIntegrationLimit) {
