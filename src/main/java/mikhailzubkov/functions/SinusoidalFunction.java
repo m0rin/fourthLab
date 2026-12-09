@@ -13,7 +13,7 @@ public class SinusoidalFunction implements BoundedRealFunction {
             throw new IllegalArgumentException("SinusoidalFunction requires not zero parameters");
         }
         if  (lowerBound > upperBound) {
-            throw new IllegalArgumentException("SinusoidalFunction requires lowerBound > upperBound");
+            throw new IllegalArgumentException("lowerBound must be less than or equal to upperBound");
         }
         this.a = a;
         this.b = b;
