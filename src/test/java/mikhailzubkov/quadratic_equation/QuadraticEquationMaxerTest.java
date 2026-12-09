@@ -2,7 +2,6 @@ package mikhailzubkov.quadratic_equation;
 
 import mikhailzubkov.QuadraticEquation;
 import mikhailzubkov.exceptions.NoSolutionException;
-import mikhailzubkov.quadratic_equation.QuadraticEquationMaxer;
 import org.junit.jupiter.api.BeforeAll;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.DisplayName;
