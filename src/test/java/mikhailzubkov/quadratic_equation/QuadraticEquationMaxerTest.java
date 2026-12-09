@@ -1,4 +1,4 @@
-package mikhailzubkov;
+package mikhailzubkov.quadratic_equation;
 
 import mikhailzubkov.exceptions.NoSolutionException;
 import mikhailzubkov.quadratic_equation.QuadraticEquationMaxer;
