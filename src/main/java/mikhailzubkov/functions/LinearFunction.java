@@ -14,7 +14,7 @@ public class LinearFunction implements BoundedRealFunction {
             throw new IllegalArgumentException("a must not be zero");
         }
         if  (lowerBound > upperBound) {
-            throw new IllegalArgumentException("lowerBound must be greater than or equal to upperBound");
+            throw new IllegalArgumentException("lowerBound must be less than or equal to upperBound");
         }
         this.a = a;
         this.b = b;
