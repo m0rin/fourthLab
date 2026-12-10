@@ -33,14 +33,18 @@ public class LinearFractionalFunction implements BoundedRealFunction {
     public LinearFractionalFunction(LinearFunction numerator, LinearFunction denominator) {
         double tempLowerBound = Math.max(numerator.getLowerBound(), denominator.getLowerBound());
         double tempUpperBound = Math.min(numerator.getUpperBound(), denominator.getUpperBound());
+
         if (tempUpperBound < tempLowerBound) {
             throw new IllegalArgumentException("domains of functions are disjoint");
         }
+
         double tempC = denominator.getA();
         double tempD = denominator.getB();
+
         if (tempLowerBound <= -tempD / tempC && -tempD / tempC <= tempUpperBound) {
             throw new OutOfDomainException("function is not define on this segment");
         }
+
         this.a = numerator.getA();
         this.b = numerator.getB();
         this.c = denominator.getA();

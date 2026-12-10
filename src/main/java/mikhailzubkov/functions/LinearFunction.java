@@ -9,11 +9,11 @@ public class LinearFunction implements BoundedRealFunction {
     private final double upperBound;
     private static final double EPSILON = 1e-9;
 
-    public LinearFunction(double a, double b,  double lowerBound, double upperBound) {
+    public LinearFunction(double a, double b, double lowerBound, double upperBound) {
         if (Math.abs(a) < EPSILON) {
             throw new IllegalArgumentException("a must not be zero");
         }
-        if  (lowerBound > upperBound) {
+        if (lowerBound > upperBound) {
             throw new IllegalArgumentException("lowerBound must be less than or equal to upperBound");
         }
         this.a = a;

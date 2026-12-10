@@ -13,9 +13,11 @@ public class ExponentialFunction implements BoundedRealFunction {
         if (Math.abs(a) < EPSILON) {
             throw new IllegalArgumentException("a must not be zero");
         }
+
         if (lowerBound > upperBound) {
             throw new IllegalArgumentException("lowerBound must be less than upperBound");
         }
+
         this.a = a;
         this.b = b;
         this.lowerBound = lowerBound;

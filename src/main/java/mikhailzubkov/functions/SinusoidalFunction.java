@@ -1,4 +1,5 @@
 package mikhailzubkov.functions;
+
 import mikhailzubkov.interfaces.BoundedRealFunction;
 
 public class SinusoidalFunction implements BoundedRealFunction {
@@ -12,7 +13,7 @@ public class SinusoidalFunction implements BoundedRealFunction {
         if (Math.abs(a) < EPSILON || Math.abs(b) < EPSILON) {
             throw new IllegalArgumentException("SinusoidalFunction requires not zero parameters");
         }
-        if  (lowerBound > upperBound) {
+        if (lowerBound > upperBound) {
             throw new IllegalArgumentException("lowerBound must be less than or equal to upperBound");
         }
         this.a = a;
