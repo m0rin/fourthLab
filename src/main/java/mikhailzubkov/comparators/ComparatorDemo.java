@@ -1,5 +1,6 @@
 package mikhailzubkov.comparators;
 
+import mikhailzubkov.products.Product;
 import java.util.Arrays;
 import java.util.Comparator;
 
